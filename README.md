@@ -3,7 +3,7 @@
 Instrumento de **triagem** autoaplicado, usado como material de apoio em palestras
 e ações de saúde mental no trabalho.
 
-**Acesse:** https://SEU-USUARIO.github.io/autoavaliacao/
+**Acesse:** https://geyuzo.github.io/autoavaliacao/
 
 ---
 
